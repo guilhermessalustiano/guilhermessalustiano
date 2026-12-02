@@ -3,6 +3,8 @@
 
 # Guilherme Salustiano
 
+Desenvolvedor FullStack | Administrador de Servidores e Sistemas Linux
+
 </div>
 
 - Técnico em Desenvolvimento de Sistemas integrado ao Ensino Médio (ETEC Bento Quirino)
