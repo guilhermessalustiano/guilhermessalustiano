@@ -1,14 +1,14 @@
 <!-- ===================== CABEÇALHO ===================== -->
 <div align="center">
 
-## Guilherme Salustiano
+# Guilherme Salustiano
 
-# Desenvolvedor FullStack | Administrador de Servidores e Sistemas Linux
+## Desenvolvedor FullStack | Administrador de Servidores e Sistemas Linux
 
 </div>
 
 - Técnico em Desenvolvimento de Sistemas integrado ao Ensino Médio (ETEC Bento Quirino)
-- Graduando em Ciência da Computação (UNIP Campinas) - conclusão prevista para Dez/2026
+- Graduando em Ciência da Computação (UNIP Campinas)
 
 <div align="center">
   <a href="https://www.linkedin.com/in/guilherme-salustiano/" target="_blank">
