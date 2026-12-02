@@ -1,9 +1,9 @@
 <!-- ===================== CABEÇALHO ===================== -->
 <div align="center">
 
-# Guilherme Salustiano
+## Guilherme Salustiano
 
-Desenvolvedor FullStack | Administrador de Servidores e Sistemas Linux
+# Desenvolvedor FullStack | Administrador de Servidores e Sistemas Linux
 
 </div>
 
